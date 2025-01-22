@@ -1,3 +1,3 @@
 * [[Home]]
-* [[Deployment]]
+* Deployment
   * [[Solving 404 Not Found]]
